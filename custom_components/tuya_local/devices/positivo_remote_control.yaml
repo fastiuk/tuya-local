@@ -3,6 +3,11 @@ products:
   - id: lwpag3bu0faaowlj
     manufacturer: Positivo
     model: Smart Controle Universal V2 H5
+  - id: nuzvlkjtqgsjbjfh
+    manufacturer: Nous
+    model: L5
+  - id: nuzvlkjtqgsjbjfh
+    manufacturer: Senda
 entities:
   - entity: remote
     dps:
